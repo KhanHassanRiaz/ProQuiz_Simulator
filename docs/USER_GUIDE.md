@@ -14,12 +14,12 @@ The application is divided into three tabs for easy navigation:
 
 ## Using the MCQ tab
 
-This tab contains four tools for your preparation.
+This tab contains five tools and more than 28,000 MCQs for your preparation.
 
 > **Important first step: select your course.**
 > At the top of the MCQ tab you will see a course selector.
-> Choose **1 Paper MCQ GK** for one-paper GK subjects, or **Special Education**
-> before opening any Special Education subject.
+> Choose **1 Paper MCQ GK** for one-paper GK subjects, **Special Education** for
+> Special Education subjects, or **CSS & PMS** for CSS and PMS subjects.
 
 ### 1. Learn (study mode)
 
@@ -64,6 +64,15 @@ Simulates a full-length examination paper, such as the PPSC 100-marks paper.
    - **Configure manually** — build a custom paper by selecting subjects and
      their percentages.
 
+### 5. Past papers
+
+Solved papers: FIA, Deputy Accountant, 30 one-paper GK papers from 2024, and the
+5,000 most repeated GK MCQs.
+
+1. Open the **MCQ Preparation** tab and click **Solved Past Papers**.
+2. Choose whether to read a paper with answers or take it as a test.
+3. Select the department or post, then the paper.
+
 ## Using the Subjective Study tab
 
 This tab is for reading detailed study material.
@@ -88,6 +97,13 @@ After the content loads, buttons appear below the subject heading. Click
 1. Select the **Subjective Study** tab.
 2. Click **Beginners English Learning Course**.
 3. Select the topic you want to learn.
+4. Click **Load Content** and start reading.
+
+### Example: the CSS and PMS course
+
+1. Select the **Subjective Study** tab.
+2. Click the **CSS & PMS** course.
+3. Select a subject (for example, *Essay (Compulsory)*), then a topic.
 4. Click **Load Content** and start reading.
 
 ## Other features

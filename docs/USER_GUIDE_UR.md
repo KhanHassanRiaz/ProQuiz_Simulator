@@ -18,12 +18,14 @@ gaya hai:
 
 ## MCQ tab ko kaise istemal karein
 
-Is tab mein aapki tayari ke liye chaar zabardast tools diye gaye hain.
+Is tab mein aapki tayari ke liye paanch zabardast tools aur 28,000 se zyada MCQs
+diye gaye hain.
 
 > **Sab se pehla zaroori qadam: apna course select karein.**
 > MCQ tab mein sab se upar aapko course select karne ka option nazar aayega.
 > 1 Paper GK ke subjects ke liye **1 Paper MCQ GK** select karein. Special
-> Education ke subjects ke liye pehle **Special Education** select karein.
+> Education ke subjects ke liye pehle **Special Education**, aur CSS aur PMS ke
+> subjects ke liye **CSS & PMS** select karein.
 
 ### 1. Learn (study mode)
 
@@ -74,6 +76,15 @@ number ka paper hota hai.
    - **Configure Manually** — apni marzi ka paper banayein, jis mein aap khud
      subjects aur unka tanasub (percentage) select kar sakte hain.
 
+### 5. Past papers
+
+Hal shuda papers: FIA, Deputy Accountant, 2024 ke 30 one-paper GK papers, aur sab
+se zyada repeat hone wale 5,000 GK MCQs.
+
+1. **MCQ Preparation** tab par jayein aur **Solved Past Papers** par click karein.
+2. Chunein ke aap paper jawabat ke sath parhna chahte hain ya test dena chahte hain.
+3. Department ya post select karein, phir paper.
+
 ## Subjective Study tab ko kaise istemal karein
 
 Yeh tab tafseeli mawad (study material) parhne ke liye hai.
@@ -99,6 +110,13 @@ ayenge. Tarjuma dekhne ke liye **Show Roman Urdu** par click karein.
 1. **Subjective Study** tab par jayein.
 2. **Beginners English Learning Course** ke button par click karein.
 3. Agli screen par, woh topic select karein jo aap seekhna chahte hain.
+4. **Load Content** par click karein aur parhna shuru karein.
+
+### Misal: CSS aur PMS course parhne ka tarika
+
+1. **Subjective Study** tab par jayein.
+2. **CSS & PMS** course ke button par click karein.
+3. Pehle **Subject** chunein (jaisa ke *Essay (Compulsory)*), phir **Topic**.
 4. **Load Content** par click karein aur parhna shuru karein.
 
 ## Deegar zaroori features

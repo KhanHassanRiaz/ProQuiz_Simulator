@@ -5,8 +5,9 @@
 <h1 align="center">ProQuiz Simulator</h1>
 
 <p align="center">
-  A Windows desktop study companion for competitive exam preparation — practice MCQs, take timed quizzes,
-  generate mock papers, and study detailed subjective notes, all offline.
+  A Windows desktop study companion for competitive exam preparation — practice 28,000+ MCQs for
+  General Knowledge, Special Education, CSS and PMS, take timed quizzes, generate mock papers, solve past papers,
+  and study detailed subjective notes, all offline.
 </p>
 
 <p align="center">
@@ -44,11 +45,13 @@ the app is engineered.
 
 | Area | Highlights |
 | --- | --- |
+| **Question bank** | 28,000+ MCQs in three courses: 1 Paper GK, Special Education, and CSS and PMS. |
+| **Past papers** | Solved papers to read or take as a test: FIA, Deputy Accountant, 30 one-paper GK papers (2024), and the 5,000 most repeated GK MCQs. |
 | **Learn mode** | Read question banks with answers visible, study all questions or a specific range. |
 | **Quiz mode** | Timed practice with configurable duration and optional "repeat wrong answers" smart mode. |
 | **Instant quiz** | Paste your own MCQ list and start a temporary quiz immediately — no import step. |
 | **Mock exam generator** | Generate full-length, exam-style papers with default PPSC-style distribution or a custom subject mix. |
-| **Subjective study** | Structured notes and courses with topic selection, page ranges, and Roman Urdu support. |
+| **Subjective study** | Structured notes for CSS and PMS, FPSC Lecturer, Special Education Teacher, 1 Paper GK and beginners' English, with topic selection and page ranges. Special Education notes include Roman Urdu. |
 | **Bookmarks** | Save your position in both MCQ and subjective study modes. |
 | **Themes** | Light and dark themes. |
 | **Offline-first** | Content packs are bundled locally; studying does not depend on a network connection. |
